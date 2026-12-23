@@ -22,3 +22,6 @@
 [submodule "aquariumcontrol-android"]
 	path = aquariumcontrol-android
 	url = https://github.com/aquariumcontrol/aquariumcontrol-android.git
+[submodule "aquariumcontrol-doc"]
+	path = aquariumcontrol-doc
+	url = https://github.com/aquariumcontrol/aquariumcontrol-doc.git
