@@ -25,3 +25,6 @@
 [submodule "aquariumcontrol-doc"]
 	path = aquariumcontrol-doc
 	url = https://github.com/aquariumcontrol/aquariumcontrol-doc.git
+[submodule "aquariumcontrol-e2e"]
+	path = aquariumcontrol-e2e
+	url = https://github.com/aquariumcontrol/aquariumcontrol-e2e.git
