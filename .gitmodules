@@ -28,3 +28,6 @@
 [submodule "aquariumcontrol-e2e"]
 	path = aquariumcontrol-e2e
 	url = https://github.com/aquariumcontrol/aquariumcontrol-e2e.git
+[submodule "aquariumcontrol-hardware"]
+	path = aquariumcontrol-hardware
+	url = https://github.com/aquariumcontrol/aquariumcontrol-hardware.git
